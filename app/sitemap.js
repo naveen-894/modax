@@ -15,6 +15,7 @@ const routes = [
   { path: '/products/rawnn', lastModified: '2026-11-17', changeFrequency: 'weekly', priority: 0.9 },
   { path: '/products/ai-resume-matcher', lastModified: '2026-11-17', changeFrequency: 'weekly', priority: 0.8 },
   { path: '/work/malenadu-amruth-chaha', lastModified: '2026-12-16', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/work/markyvichara', lastModified: '2026-12-16', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/shopify-alternative-india', lastModified: '2026-11-17', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/rawnn-vs-shopify', lastModified: '2026-11-17', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/rawnn-vs-woocommerce', lastModified: '2026-11-17', changeFrequency: 'monthly', priority: 0.6 },

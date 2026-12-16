@@ -10,6 +10,7 @@ import { ChevronDown } from 'lucide-react'
  * links. Visitors get a short list by default; crawlers always see all of them. */
 const primaryLinks = [
   { href: '/work/malenadu-amruth-chaha', label: 'Malenadu Amruth Chaha Case Study' },
+  { href: '/work/markyvichara', label: 'Markyvichara Case Study' },
   { href: '/blog', label: 'Blog' },
   { href: '/ecommerce-website-cost-india', label: 'Ecommerce Website Cost in India' },
   { href: '/shopify-alternative-india', label: 'Shopify Alternative India' },
