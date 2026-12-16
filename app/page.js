@@ -2,12 +2,15 @@ import Navigation from '../components/Navigation'
 import Hero from '../components/Hero'
 import ProductHighlight from '../components/ProductHighlight'
 import EcommerceShowcase from '../components/EcommerceShowcase'
+import OurWork from '../components/OurWork'
 import HowWeWork from '../components/HowWeWork'
 import WhyModax from '../components/WhyModax'
+import Testimonial from '../components/Testimonial'
 import CTA from '../components/CTA'
 import Footer from '../components/Footer'
 import JsonLd from '../components/JsonLd'
 import { SITE_URL } from '../lib/constants'
+import { getApprovedTestimonial } from '../lib/testimonials'
 
 const organizationSchema = {
   '@context': 'https://schema.org',
@@ -47,6 +50,8 @@ const organizationSchema = {
 }
 
 export default function Home() {
+  const testimonial = getApprovedTestimonial('malenadu-amruth-chaha')
+
   return (
     <div className="min-h-screen">
       <JsonLd data={organizationSchema} />
@@ -55,8 +60,16 @@ export default function Home() {
         <Hero />
         <EcommerceShowcase />
         <ProductHighlight />
+        <OurWork />
         <HowWeWork />
         <WhyModax />
+        {testimonial && (
+          <section className="section-padding bg-white">
+            <div className="container-max">
+              <Testimonial testimonial={testimonial} />
+            </div>
+          </section>
+        )}
         <CTA />
       </main>
       <Footer />
