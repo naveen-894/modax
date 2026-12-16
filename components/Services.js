@@ -33,7 +33,7 @@ export default function Services() {
     {
       number: "06",
       title: "Website Development",
-      description: "Fast, modern websites and web apps — designed, built and deployed by one team.",
+      description: "Fast, modern websites and web apps — including bilingual, WhatsApp-first sites for franchises and local businesses — designed, built and deployed by one team.",
     },
     {
       number: "07",

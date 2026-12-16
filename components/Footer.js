@@ -62,6 +62,7 @@ export default function Footer() {
               <li><Link href="/" className="text-modax-muted hover:text-white transition-colors text-sm">Home</Link></li>
               <li><Link href="/services" className="text-modax-muted hover:text-white transition-colors text-sm">Services</Link></li>
               <li><Link href="/products" className="text-modax-muted hover:text-white transition-colors text-sm">Products</Link></li>
+              <li><Link href="/#our-work" className="text-modax-muted hover:text-white transition-colors text-sm">Work</Link></li>
               <li><Link href="/about" className="text-modax-muted hover:text-white transition-colors text-sm">About</Link></li>
               <li><Link href="/contact" className="text-modax-muted hover:text-white transition-colors text-sm">Contact</Link></li>
             </ul>

@@ -49,6 +49,7 @@ export default function Navigation() {
     home: '/',
     services: '/services',
     products: '/products',
+    work: '/#our-work',
     about: '/about',
     contact: '/contact'
   }
@@ -57,6 +58,7 @@ export default function Navigation() {
     { href: navLinks.home, label: 'Home' },
     { href: navLinks.services, label: 'Services' },
     { href: navLinks.products, label: 'Products' },
+    { href: navLinks.work, label: 'Work' },
     { href: navLinks.about, label: 'About' },
   ]
 

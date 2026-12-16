@@ -26,7 +26,7 @@ export default function RawnnProductHero() {
           <div className="text-sm text-modax-body mt-1.5">Commission on sales</div>
         </div>
         <div>
-          <div className="inline-block text-2xl font-bold text-modax-navy bg-modax-gold-tint px-3 py-1 rounded-md">2–6 wks</div>
+          <div className="inline-block text-2xl font-bold text-modax-navy bg-modax-gold-tint px-3 py-1 rounded-md">3–10 wks</div>
           <div className="text-sm text-modax-body mt-1.5">Time to launch</div>
         </div>
       </div>

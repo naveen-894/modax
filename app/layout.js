@@ -6,7 +6,7 @@ import MotionProvider from '../components/MotionProvider'
 export const metadata = {
   metadataBase: new URL('https://www.modax.in'),
   title: 'Modax | AI, Website & Ecommerce Development in Bengaluru',
-  description: 'Bengaluru tech studio building AI tools, websites, apps and Rawnn, an ecommerce platform you own. Fixed-scope projects, live in 2–6 weeks. Book a free call.',
+  description: 'Bengaluru tech studio building AI tools, websites, apps and Rawnn, an ecommerce platform you own. Fixed-scope projects, live in 3–10 weeks. Book a free call.',
   keywords: ['modax bengaluru', 'modax', 'AI tools', 'website development', 'ecommerce platform', 'app development', 'software development company', 'AI automation', 'Bengaluru'],
   authors: [{ name: 'Modax' }],
   creator: 'Modax',
@@ -16,7 +16,7 @@ export const metadata = {
   },
   openGraph: {
     title: 'Modax | AI, Website & Ecommerce Development in Bengaluru',
-    description: 'Bengaluru tech studio building AI tools, websites, apps and Rawnn, an ecommerce platform you own. Fixed-scope projects, live in 2–6 weeks.',
+    description: 'Bengaluru tech studio building AI tools, websites, apps and Rawnn, an ecommerce platform you own. Fixed-scope projects, live in 3–10 weeks.',
     url: 'https://www.modax.in/',
     siteName: 'Modax',
     locale: 'en_US',
@@ -33,7 +33,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Modax | AI, Website & Ecommerce Development in Bengaluru',
-    description: 'Bengaluru tech studio building AI tools, websites, apps and Rawnn, an ecommerce platform you own. Fixed-scope projects, live in 2–6 weeks.',
+    description: 'Bengaluru tech studio building AI tools, websites, apps and Rawnn, an ecommerce platform you own. Fixed-scope projects, live in 3–10 weeks.',
     images: ['/images/og-image.jpg'],
   },
   robots: {

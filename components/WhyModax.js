@@ -23,6 +23,10 @@ export default function WhyModax() {
     {
       title: "One team, every layer",
       description: "AI tools, websites and apps — built, deployed and supported by the same team, not handed off between vendors."
+    },
+    {
+      title: "Built for how your customers actually search",
+      description: "Local-language and mobile-first design when that's where your customers are — not just an English desktop site."
     }
   ]
 
