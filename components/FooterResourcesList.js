@@ -9,6 +9,7 @@ import { ChevronDown } from 'lucide-react'
  * toggles a CSS height/opacity transition, it never unmounts the extra
  * links. Visitors get a short list by default; crawlers always see all of them. */
 const primaryLinks = [
+  { href: '/work/malenadu-amruth-chaha', label: 'Malenadu Amruth Chaha Case Study' },
   { href: '/blog', label: 'Blog' },
   { href: '/ecommerce-website-cost-india', label: 'Ecommerce Website Cost in India' },
   { href: '/shopify-alternative-india', label: 'Shopify Alternative India' },
