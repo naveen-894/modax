@@ -25,7 +25,7 @@ export default function ProductsShowcase() {
         "Launch your own branded store, not a listing on a marketplace",
         "List a product in minutes with AI-drafted titles, descriptions & sizes/variants",
         "Payments and shipping handled end to end through Razorpay & Shiprocket",
-        "Live in 2–6 weeks, built and set up for your brand"
+        "Live in 3–10 weeks, built and set up for your brand"
       ],
       badges: ["Own It, Don't Rent It", "AI-Assisted Listings", "Built by Modax"],
       screenshot: {

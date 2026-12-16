@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     question: 'How long does ecommerce website development take?',
-    answer: 'Most stores are live in 2-6 weeks depending on the plan and how ready your catalogue and brand assets are.',
+    answer: 'Most stores are live in 3-10 weeks depending on the plan and how ready your catalogue and brand assets are.',
   },
 ]
 

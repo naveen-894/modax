@@ -5,7 +5,7 @@ export default function RawnnProductHowItWorks() {
     {
       step: "01",
       title: "We set up your store",
-      description: "Book a demo and we build your dedicated storefront, admin panel and owner control panel — set up for your brand, on your own domain and servers, live in 2–6 weeks.",
+      description: "Book a demo and we build your dedicated storefront, admin panel and owner control panel — set up for your brand, on your own domain and servers, live in 3–10 weeks.",
       icon: <UserPlus className="w-8 h-8 text-modax-blue-deep" />
     },
     {

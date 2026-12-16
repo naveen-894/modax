@@ -47,7 +47,7 @@ const useCases = [
 const faqs = [
   {
     question: 'How fast can web app development in Bangalore actually ship?',
-    answer: 'Most MVPs and internal tools are live in 2-6 weeks, depending on scope — you get a firm date in the fixed-scope proposal before work starts.',
+    answer: 'Most MVPs and internal tools are live in 3-10 weeks, depending on scope — you get a firm date in the fixed-scope proposal before work starts.',
   },
   {
     question: 'Do you build mobile apps too?',
@@ -69,9 +69,9 @@ export default function AppDevelopmentPage() {
           eyebrow="Web app & MVP development, Bengaluru"
           title="Web apps and MVPs, "
           accent="shipped in weeks"
-          description="Custom software development in Bangalore for internal dashboards, ops tools and startup MVPs — built end to end as a working app, not a prototype. Fixed scope, 2-6 week timelines, your stack and your code."
+          description="Custom software development in Bangalore for internal dashboards, ops tools and startup MVPs — built end to end as a working app, not a prototype. Fixed scope, 3-10 week timelines, your stack and your code."
           stats={[
-            { value: '2–6 wks', label: 'Typical timeline' },
+            { value: '3–10 wks', label: 'Typical timeline' },
             { value: 'Fixed scope', label: 'No open-ended retainer' },
           ]}
         >

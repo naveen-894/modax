@@ -30,7 +30,7 @@ export default function EcommerceShowcase() {
           </div>
           <div className="flex items-center gap-2 text-sm text-modax-body">
             <ShieldCheck className="w-4 h-4 text-modax-blue-deep" />
-            One-time cost · Your own servers · Live in 2–6 weeks
+            One-time cost · Your own servers · Live in 3–10 weeks
           </div>
           <Link href="/products/rawnn#compare" className="inline-flex items-center gap-1.5 text-sm font-semibold text-modax-blue-deep hover:text-modax-blue transition-colors mt-1">
             See how Rawnn compares

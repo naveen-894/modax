@@ -16,7 +16,7 @@ export default function HowWeWork() {
     {
       number: "03",
       title: "Working product in weeks",
-      description: "Most projects ship in 2–6 weeks, depending on scope. You'll get a firm date in the proposal.",
+      description: "Most projects ship in 3–10 weeks, depending on scope. You'll get a firm date in the proposal.",
     },
     {
       number: "04",

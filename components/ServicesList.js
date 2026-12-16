@@ -10,7 +10,7 @@ export default function ServicesList() {
       title: "Ecommerce platform (Rawnn)",
       description: "A fully owned ecommerce platform for established businesses — customer website, store admin panel and owner control panel, on your own servers. One-time cost, no commission.",
       useCases: ["D2C brands: a premium branded store, not a marketplace listing", "Retailers: move from Instagram/WhatsApp selling to a real storefront", "Established businesses: replace recurring platform fees with a one-time build"],
-      youGet: ["A store built and set up for your brand, live in 2–6 weeks", "Payments and shipping handled via Razorpay & Shiprocket", "Full source code licence, running on your own servers"],
+      youGet: ["A store built and set up for your brand, live in 3–10 weeks", "Payments and shipping handled via Razorpay & Shiprocket", "Full source code licence, running on your own servers"],
       link: "/products/rawnn"
     },
     {
@@ -25,7 +25,7 @@ export default function ServicesList() {
       icon: <Globe className="w-8 h-8 text-modax-blue-deep" />,
       title: "Website development",
       description: "We design, build and deploy fast, modern websites — marketing sites, landing pages and web apps that are easy to maintain and built to convert.",
-      useCases: ["Startups: a launch-ready marketing site and landing pages", "Established brands: a redesign that loads fast and converts better", "Products: a web app front-end for an existing backend or API"],
+      useCases: ["Startups: a launch-ready marketing site and landing pages", "Established brands: a redesign that loads fast and converts better", "Products: a web app front-end for an existing backend or API", "Franchises & local businesses: a bilingual, WhatsApp-first site built on Next.js to turn visitors into enquiries"],
       youGet: ["A responsive, SEO-ready site built on modern tooling", "Clean handoff with docs, or we host and maintain it for you", "Analytics and tracking set up from day one"],
       link: "/services/website-development"
     },
